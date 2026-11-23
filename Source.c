@@ -101,7 +101,7 @@ int Z2() {
 }
 
 int Z3() {
-    setlocale(LC_ALL, "Russian");
+    setlocale(LC_ALL, "Russian"); 
 
     int n;
     printf("Введите целое трехзначное число N: ");
